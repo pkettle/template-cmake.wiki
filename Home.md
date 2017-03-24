@@ -1,4 +1,4 @@
-myToolbox:
+# myToolbox Template: #
 
 Matlab is the workhorse for algorithm development, and much of the Authors algorithms begins as a Matlab implementation which subsequently is migrated to C. As part of this flow, a Matlab Mex wrapper is used to develop a Matlab executable version of the c implementation. 
 
